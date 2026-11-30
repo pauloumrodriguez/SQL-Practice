@@ -47,3 +47,4 @@ These are scripts that answer questions from DataLemur. Links to questions and m
 | [International Call Percentage](https://datalemur.com/questions/international-call-percentage) | [Solution](./DataLemur/international_call_percentage.sql) |
 | [Patient Support Analysis (Part 2)](https://datalemur.com/questions/uncategorized-calls-percentage) | [Solution](./DataLemur/uncategorized_calls_percentage.sql) |
 | [Active User Retention](https://datalemur.com/questions/user-retention)                  | [Solution](./DataLemur/user_retention.sql)            |
+| [Y-on-Y Growth Rate](https://datalemur.com/questions/yoy-growth-rate)                     | [Solution](./DataLemur/yoy_growth_rate.sql)           |
