@@ -48,3 +48,4 @@ These are scripts that answer questions from DataLemur. Links to questions and m
 | [Patient Support Analysis (Part 2)](https://datalemur.com/questions/uncategorized-calls-percentage) | [Solution](./DataLemur/uncategorized_calls_percentage.sql) |
 | [Active User Retention](https://datalemur.com/questions/user-retention)                  | [Solution](./DataLemur/user_retention.sql)            |
 | [Y-on-Y Growth Rate](https://datalemur.com/questions/yoy-growth-rate)                     | [Solution](./DataLemur/yoy_growth_rate.sql)           |
+| [Maximize Prime Item Inventory](https://datalemur.com/questions/prime-warehouse-storage) | [Solution](./DataLemur/prime_warehouse_storage.sql)   |
