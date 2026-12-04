@@ -49,3 +49,4 @@ These are scripts that answer questions from DataLemur. Links to questions and m
 | [Active User Retention](https://datalemur.com/questions/user-retention)                  | [Solution](./DataLemur/user_retention.sql)            |
 | [Y-on-Y Growth Rate](https://datalemur.com/questions/yoy-growth-rate)                     | [Solution](./DataLemur/yoy_growth_rate.sql)           |
 | [Maximize Prime Item Inventory](https://datalemur.com/questions/prime-warehouse-storage) | [Solution](./DataLemur/prime_warehouse_storage.sql)   |
+| [Median Google Search Frequency](https://datalemur.com/questions/median-search-freq)      | [Solution](./DataLemur/median_search_freq.sql)        |
