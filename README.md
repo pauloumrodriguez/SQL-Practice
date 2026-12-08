@@ -50,3 +50,4 @@ These are scripts that answer questions from DataLemur. Links to questions and m
 | [Y-on-Y Growth Rate](https://datalemur.com/questions/yoy-growth-rate)                     | [Solution](./DataLemur/yoy_growth_rate.sql)           |
 | [Maximize Prime Item Inventory](https://datalemur.com/questions/prime-warehouse-storage) | [Solution](./DataLemur/prime_warehouse_storage.sql)   |
 | [Median Google Search Frequency](https://datalemur.com/questions/median-search-freq)      | [Solution](./DataLemur/median_search_freq.sql)        |
+| [Advertiser Status](https://datalemur.com/questions/updated-status)                       | [Solution](./DataLemur/updated_status.sql)            |
