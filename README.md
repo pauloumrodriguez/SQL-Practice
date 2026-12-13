@@ -53,3 +53,4 @@ These are scripts that answer questions from DataLemur. Links to questions and m
 | [Advertiser Status](https://datalemur.com/questions/updated-status)                       | [Solution](./DataLemur/updated_status.sql)            |
 | [Consecutive Filing Years](https://datalemur.com/questions/consecutive-filing-years)      | [Solution](./DataLemur/consecutive_filing_years.sql)  |
 | [Marketing Touch Streak](https://datalemur.com/questions/marketing-touch-streak)          | [Solution](./DataLemur/marketing_touch_streak.sql)    |
+| [Pizza Toppings Cost Analysis](https://datalemur.com/questions/pizzas-topping-cost)        | [Solution](./DataLemur/pizzas_topping_cost.sql)       |
