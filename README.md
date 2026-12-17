@@ -56,3 +56,4 @@ These are scripts that answer questions from DataLemur. Links to questions and m
 | [Pizza Toppings Cost Analysis](https://datalemur.com/questions/pizzas-topping-cost)        | [Solution](./DataLemur/pizzas_topping_cost.sql)       |
 | [Patient Support Analysis (Part 3)](https://datalemur.com/questions/patient-call-history)  | [Solution](./DataLemur/patient_call_history.sql)      |
 | [Patient Support Analysis (Part 4)](https://datalemur.com/questions/long-calls-growth)    | [Solution](./DataLemur/long_calls_growth.sql)         |
+| [Repeated Payments](https://datalemur.com/questions/repeated-payments)                    | [Solution](./DataLemur/repeated_payments.sql)         |
