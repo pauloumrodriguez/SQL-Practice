@@ -58,3 +58,4 @@ These are scripts that answer questions from DataLemur. Links to questions and m
 | [Patient Support Analysis (Part 4)](https://datalemur.com/questions/long-calls-growth)    | [Solution](./DataLemur/long_calls_growth.sql)         |
 | [Repeated Payments](https://datalemur.com/questions/repeated-payments)                    | [Solution](./DataLemur/repeated_payments.sql)         |
 | [Reactivated Users](https://datalemur.com/questions/reactivated-users)                    | [Solution](./DataLemur/reactivated_users.sql)         |
+| [Senior Managers](https://datalemur.com/questions/senior-managers-reportees)              | [Solution](./DataLemur/senior_managers_reportees.sql) |
