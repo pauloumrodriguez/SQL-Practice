@@ -66,3 +66,4 @@ These are scripts that answer questions from DataLemur and LeetCode. Links to qu
 | Question                                                                                   | Answer                                                |
 | :----------------------------------------------------------------------------------------- | :---------------------------------------------------- |
 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/description/)        | [Solution](./LeetCode/combine_two_tables.sql)         |
+| [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/)              | [Solution](./LeetCode/second_highest_salary.sql)      |
